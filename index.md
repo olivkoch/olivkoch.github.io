@@ -75,7 +75,7 @@ Also on [Google Scholar](https://scholar.google.fr/citations?user=lePnZK0AAAAJ&h
 
 ## Teaching
 
-- Deep Learning class at Master level at [ENSAE](https://www.ensae.fr/en), since Spring 2024
+- Deep Learning class at Master level at [ENSAE](https://www.ensae.fr/en), since Spring 2023
 - M2 level at Paris Dauphine University, [IASD](https://dauphine.psl.eu/en/training/masters-degrees/computer-science/m2-artificial-intelligence-systems-data/program), 2019-2020
 - Workshop on Recommendation, Ecole Polytechnique [Data Science Summer School](https://2019.ds3-datascience-polytechnique.fr/day-4-5-sessions/), June 2018 & 2019
 - [Java at MIT over IAP](https://dspace.mit.edu/handle/1721.1/46341), 2008 – one of the first courses on [OpenCourseWare](https://dspace.mit.edu/bitstream/handle/1721.1/46341/6-092January--IAP--2008/OcwWeb/Electrical-Engineering-and-Computer-Science/6-092January--IAP--2008/CourseHome/)
